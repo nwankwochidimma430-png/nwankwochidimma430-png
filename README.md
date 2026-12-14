@@ -5,7 +5,7 @@
 
 <p align="center">
   <img
-    src="https://github.com/nwankwochidimma430/nwankwochidimma430-png/blob/main/Nwankwo%20Chidimma_%20Cybersecurity%20Visionary.png?raw=true"
+    src="https://github.com/nwankwochidimma430-png/nwankwochidimma430-png/blob/main/Nwankwo%20Chidimma_%20Cybersecurity%20Visionary.png?raw=true"
     alt="Nwankwo Chidimma - Cybersecurity Profile Banner"
     width="100%"
   />
